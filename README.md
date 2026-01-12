@@ -8,6 +8,9 @@ Read X/Twitter bookmarks via the `bird` CLI. The agent validates the active acco
 - Blocks if the account does not match `BIRD_EXPECTED_USER`.
 - Supports an optional `BIRD_COOKIE_SOURCE` for auth configuration.
 
+## Sample output
+![Sample output](assets/bookmarks-sample.png)
+
 ## How it works (agent-driven)
 - You ask in natural language (for example: "show my X bookmarks" or "summarize the apps I saved").
 - The agent ensures `bird` is installed (via `scripts/setup.sh`) and `BIRD_EXPECTED_USER` is set.
@@ -26,8 +29,6 @@ Example prompts:
 - "Find bookmarks about SSH or infra tools"
 - "Export my bookmarks as JSON"
 
-## Sample output
-![Sample output](assets/bookmarks-sample.png)
 
 ## Manual CLI (optional)
 If installed under a project at `.codex/skills/x-bookmarks-manager`:
