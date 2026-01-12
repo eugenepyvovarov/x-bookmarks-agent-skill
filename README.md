@@ -26,6 +26,9 @@ Example prompts:
 - "Find bookmarks about SSH or infra tools"
 - "Export my bookmarks as JSON"
 
+## Sample output
+![Sample output](assets/bookmarks-sample.png)
+
 ## Manual CLI (optional)
 If installed under a project at `.codex/skills/x-bookmarks-manager`:
 - `bash .codex/skills/x-bookmarks-manager/scripts/setup.sh`
